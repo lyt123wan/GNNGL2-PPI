@@ -1,0 +1,2 @@
+epoch: 0, now learning rate: 0.001
+epoch: 0, Training_avg: label_loss: 9455.040364583334, recall: 0.7247657418279059, precision: 0.3991589871784544, F1: 0.5144257851262471, Validation_avg: loss: 10131.564453125, recall: 0.9560849598162756, precision: 0.386740972947865, F1: 0.550715053277984, Best valid_f1: 0.550715053277984, in 0 epoch

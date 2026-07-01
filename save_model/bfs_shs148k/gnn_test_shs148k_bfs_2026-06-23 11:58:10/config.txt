@@ -1,0 +1,17 @@
+description = test_shs148k_bfs
+ppi_path = ./data/protein.actions.SHS148k.STRING.txt
+pseq_path = ./data/protein.SHS148k.sequences.dictionary.tsv
+vec_path = ./data/vec5_CTC.txt
+pre_emb_path = ./data/pretrained_emb/shs_our_model_all.pickle
+go_onehot_path = None
+pro_go_def_path = None
+split_new = True
+split_mode = bfs
+train_valid_index_path = ./train_valid_index_json_%s/shs148k.bfs.fold1.json
+use_lr_scheduler = True
+save_path = ./save_model/bfs_shs148k/
+graph_only_train = False
+batch_size = 2048
+epochs = 300
+
+train gnn, train_num: 35580, valid_num: 8908

@@ -1,0 +1,9 @@
+*.pyc
+*.pyd
+*.pyo
+.vscode/
+*.zip
+*.pth
+*.ckpt
+*.pt
+*.log
